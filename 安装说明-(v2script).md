@@ -4,26 +4,26 @@ TCP+TLS+WEB
 sudo apt-get install curl -y -qq
 下载并執行脚本
 
-bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script
+`bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script`
 出现以下选单时，输入 1 然后回车
 
-v2Ray TCP+TLS+WEB automated script v1.0
-author: phlinhng
+`v2Ray TCP+TLS+WEB automated script v1.0`
+`author: phlinhng`
 
-1) 安装TCP+TLS+WEB
-2) 显示vmess链接
-3) 管理订阅
-4) 设置CDN
-5) 设置电报代理
-6) VPS工具
-7) 更新v2ray-core
-8) 更新tls-shunt-proxy
-9) 卸载TCP+TLS+WEB
+`1) 安装TCP+TLS+WEB`
+`2) 显示vmess链接`
+`3) 管理订阅`
+`4) 设置CDN`
+`5) 设置电报代理`
+`6) VPS工具`
+`7) 更新v2ray-core`
+`8) 更新tls-shunt-proxy`
+`9) 卸载TCP+TLS+WEB`
 
 选择操作[输入任意值或按Ctrl+C退出]: 1
 输入设置好 A 纪录的子域名，Enter 【将 [www.exapmle.com](http://www.exapmle.com/) 换成你的子域名】
 
-解析到本 VPS 的域名: www.example.com
+`解析到本 VPS 的域名: www.example.com`
 大约 1 分钟后会出现以下信息，代表安装完成。
 
 安装TCP+TLS+WEB成功!
