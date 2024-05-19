@@ -4,7 +4,7 @@ TCP+TLS+WEB
 sudo apt-get install curl -y -qq
 下载并執行脚本
 
-`bash <(curl -sL https://raw.githubusercontent.com/phlinhng/v2ray-tcp-tls-web/master/install.sh) && v2script`
+`bash <(curl -sL https://raw.githubusercontent.com/KIEV5/v2ray-tcp-tls-web/master/install.sh) && v2script`
 出现以下选单时，输入 1 然后回车
 
 v2Ray TCP+TLS+WEB automated script v1.0
